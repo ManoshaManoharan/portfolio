@@ -1,0 +1,319 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f0f0f;
+    color:#fff;
+}
+
+/* ---NAVBAR ---*/
+
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:10px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#111;
+    z-index:1000;
+    font-weight: 600;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.logo span{
+    color:#ff004f;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#fff;
+    font-size:16px;
+    position:relative;
+    transition:0.3s;
+}
+
+nav ul li a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:#ff004f;
+    transition:0.4s;
+}
+
+nav ul li a:hover{
+    color:#ff004f;
+}
+
+nav ul li a:hover::after{
+    width:100%;
+}
+
+/* ---HEADER--- */
+
+header{
+    padding-top:90px; 
+}
+
+.hero{
+    height:100vh;
+    background:url(./images/compu.jpg);
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:0 20px;
+    line-height:60px;
+}
+
+.hero h1{
+    font-size:55px;
+    color:orangered;
+}
+
+.hero span{
+    color:#ff004f;
+}
+
+.hero p{
+    margin:15px 0;
+    font-size:20px;
+    color:#fff
+}
+
+.btn{
+    padding:12px 28px;
+    background:#ff004f;
+    text-decoration: none;
+    color:#fff;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#fff;
+    color:#ff004f;
+}
+
+/* --- SECTIONS ---*/
+
+section{
+    padding:100px 8%;
+    min-height:100vh;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:32px;
+}
+
+/* --- ABOUT --- */
+
+.about-container{
+    display:flex;
+    gap:50px;
+    align-items:center;
+}
+
+.about-img img{
+    width:350px;
+    
+}
+
+.about-text{
+    flex:1;
+    line-height:30px;
+}
+.about-text h2
+{
+    color: #ff004f;
+}
+/* --- SKILLS --- */
+
+.skill {
+    width: 150px;
+    height: 150px;
+    background: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border: 2px solid #ff004f;
+    border-radius: 0;  
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+.skill-box
+{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 15px;
+}
+
+
+.skill:hover {
+    background: #ff004f;
+    color: #fff;
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 15px 30px rgba(255, 0, 79, 0.4);
+}
+/* --- PROJECTS --- */
+
+.project-container{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:300px;
+    height: 400px;
+    background:#1a1a1a;
+    border-radius:10px;
+    overflow:hidden;
+    transition:0.4s;
+    text-align: center;
+}
+.card p
+{
+    color: #ff004f;
+    letter-spacing:0.2px;
+}
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* --- CONTACT ---*/
+
+.contact-container{
+    display:flex;
+    gap:40px;
+}
+
+.contact-info{
+    flex:1;
+}
+
+.contact-form{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:12px;
+    border:none;
+    border-radius:5px;
+}
+
+/* --- FOOTER --- */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+}
+
+/* --- RESPONSIVE --- */
+
+@media(max-width:992px){
+
+    .about-container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .contact-container{
+        flex-direction:column;
+    }
+
+}
+
+@media(max-width:768px){
+
+    nav ul{
+        gap:15px;
+        font-size:14px;
+    }
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    nav{
+        padding:15px 5%;
+    }
+
+    nav ul{
+        display:none; 
+    }
+
+    .hero{
+        height:90vh;
+    }
+
+    .hero h1{
+        font-size:30px;
+    }
+
+    section{
+        padding:70px 5%;
+    }
+
+    .card{
+        width:100%;
+    }
+
+}
